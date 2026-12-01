@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/krishna-k-0156aa286/">
+  <a href="https://www.linkedin.com//">
     <img src="https://img.shields.io/badge/LinkedIn-Krishnaraj-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:kkrishnarajr@gmail.com">
