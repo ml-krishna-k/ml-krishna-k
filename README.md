@@ -43,7 +43,7 @@
 ## 🎓 Education
 
 - 🏫 **St. Joseph’s College of Engineering**  
-  B.E. in AI & ML | `2023 – Present`  
+  B.E. in AI & ML 
   GPA: `8.32 / 10`
 
 - 🏫 **Pon Vidhyashram School**  
